@@ -4,6 +4,8 @@ External [Inspect AI](https://inspect.aisi.org.uk/) `SandboxEnvironment` provide
 
 `inspect-runcrate` registers the `runcrate` sandbox provider automatically via Python entry points so you can run Inspect AI evaluations directly on dedicated Runcrate GPU or CPU VMs without extra vendor SDKs.
 
+Full setup guide and configuration reference: [Runcrate Inspect AI integration docs](https://www.runcrate.ai/docs/integrations/inspect).
+
 ## Features
 
 - **Automatic Inspect AI discovery:** Registers the `runcrate` sandbox type via `[project.entry-points.inspect_ai]` (`--sandbox runcrate` or `sandbox=("runcrate", "runcrate.yaml")`).
