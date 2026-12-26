@@ -1,0 +1,13 @@
+# Example Runcrate sandbox configuration for Inspect AI.
+#
+# Usage:
+#   pip install inspect-runcrate
+#   export RUNCRATE_API_KEY="rc_live_..."
+#   inspect eval my_eval.py --sandbox runcrate:examples/runcrate.yaml --max-sandboxes 2
+
+gpu_type: H100
+gpu_count: 1
+template: ubuntu-devbox
+max_hourly_rate: 3.50
+max_runtime_minutes: 120
+working_dir: /workspace
